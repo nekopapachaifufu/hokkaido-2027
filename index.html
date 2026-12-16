@@ -202,6 +202,24 @@ h2.sec{font-size:18px;font-weight:900;margin:22px 4px 10px;color:var(--fuji-deep
 .nav button:active{transform:scale(.93)}
 .nav button svg{width:22px;height:22px;margin-bottom:1px}
 .nav button.on{background:var(--fuji);color:#fff}
+@media (max-width:400px){.nav button{min-width:54px;padding:8px 8px}}
+.mapfilter{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 10px}
+.mapfilter::-webkit-scrollbar{display:none}
+.mapfilter button{flex:0 0 auto;border:0;background:var(--snow);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:700;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08);cursor:pointer}
+.mapfilter button.on{background:var(--fuji);color:#fff}
+#routemap polyline{transition:opacity .2s}
+.allroute{background:var(--snow);border-radius:var(--r-md);box-shadow:var(--shadow);padding:12px 14px}
+.allroute ol{margin:6px 0 10px;padding-left:20px;font-size:14px;line-height:1.7}
+.hcard{background:var(--snow);border-radius:var(--r-lg);box-shadow:var(--shadow);margin-bottom:14px;overflow:hidden}
+.hcard img{width:100%;height:200px;object-fit:cover;display:block}
+.hcard .hb{padding:14px 16px 16px}
+.hcard h3{margin:0 0 2px;font-size:17px}
+.hcard .hsub{margin:0 0 10px;color:var(--warm);font-size:13.5px}
+.hcard dl{display:grid;grid-template-columns:68px 1fr;gap:7px 10px;margin:0 0 12px;font-size:14px}
+.hcard dt{font-weight:700;color:#4a5462}
+.hcard dd{margin:0}
+.hcard .todo{background:#fff4e5;border-radius:10px;padding:8px 10px;font-size:13.5px;margin-bottom:12px}
+.hcard .links{display:flex;flex-wrap:wrap;gap:8px}
 </style>
 </head>
 <body>
@@ -226,7 +244,7 @@ h2.sec{font-size:18px;font-weight:900;margin:22px 4px 10px;color:var(--fuji-deep
 
 <!-- 指南 -->
 <main class="view" id="v-guide" aria-label="指南">
-  <div class="notice"><b>自駕版行程：</b>札幌由縁連住 4 晚 → 美瑛 Adagio 連住 3 晚 → 美瑛 Adagio 2 晚，札幌 ⇄ 旭川搭 JR 特急，兩地各租一台車；登別、小樽都是白天從札幌開車來回。住宿全部訂好了。</div>
+  <div class="notice"><b>自駕版行程：</b>札幌由縁連住 4 晚 → 美瑛 Adagio 連住 3 晚，札幌 ⇄ 旭川搭 JR 特急，兩地各租一台車；登別、小樽都是白天從札幌開車來回。住宿全部訂好了。</div>
 
   <h2 class="sec">航班資訊</h2>
   <div class="card">
@@ -273,18 +291,7 @@ h2.sec{font-size:18px;font-weight:900;margin:22px 4px 10px;color:var(--fuji-deep
   </div>
 
   <h2 class="sec">住宿</h2>
-  <div class="card">
-    <h3>札幌：ONSEN RYOKAN 由縁 札幌（1/25–1/28，連住 4 晚，雙人房 ×3）</h3>
-    <p><b>位置：</b>札幌站和大通之間，地下鐵大通站 1 號出口步行約 8 分鐘，到薄野搭計程車很近。</p>
-    <p><b>特色：</b>都市裡的溫泉旅館，大浴場有露天風呂和桑拿，用登別カルルス溫泉運來的源泉。大浴場 15:00–翌 1:00、6:00–10:00。館內和食餐廳「夏下冬上」有早餐和御膳（7:00–10:00）。</p>
-    <p><b>房間：</b>3 間雙人房，每間最多 2 人，房內是淋浴。15:00 入住、11:00 退房，可以免費寄放行李。</p>
-    <p><b>停車：</b>每晚 2,000 日圓，15:00 到隔天 11:00；車位有限、先到先停、不能預約。有車的只有 1/26、1/27 兩晚，要問白天車能不能留著；停滿就停附近收費停車場。</p>
-    <p><b>要處理：</b>Mori Sapporo（原 1/25 起 7 晚）和 Rakuten STAY（1/25–26）如果有訂，都要取消，先看取消規定。</p>
-    <div class="links" style="margin-top:10px"><a class="btn btn-main" href="https://www.google.com/maps/search/?api=1&amp;query=ONSEN%20RYOKAN%20%E7%94%B1%E7%B8%81%20%E6%9C%AD%E5%B9%8C" target="_blank" rel="noopener">📍 由縁札幌 Google Maps</a></div>
-    <h3 style="margin-top:14px">美瑛：Adagio Retreat Tokachidake 緩慢瑞萃（1/29–1/31，3 晚）</h3>
-    <p>薰衣草森林集團的獨棟 Villa，美瑛町水沢，離美瑛市區約 5 公里，免費停車。櫃台有服務時間，原訂 1/27–28，要改成 1/29–1/31 三晚。1/29 約 16:00 入住；1/29 和 1/31 的晚餐要預約也一起問。</p>
-    <div class="links" style="margin-top:10px"><a class="btn btn-main" href="https://www.google.com/maps/search/?api=1&amp;query=Adagio%20Retreat%20Tokachidake" target="_blank" rel="noopener">📍 Adagio Google Maps</a></div>
-  </div>
+  <div class="card"><p>札幌由縁 1/25–1/28（4 晚）、美瑛 Adagio 1/29–1/31（3 晚）。地址、電話、入住退房時間都在下方的「住宿」分頁。</p></div>
 
   <h2 class="sec">自駕重點</h2>
   <div class="card">
@@ -361,9 +368,16 @@ h2.sec{font-size:18px;font-weight:900;margin:22px 4px 10px;color:var(--fuji-deep
   </div>
 </main>
 
+<!-- 住宿 -->
+<main class="view" id="v-hotel" aria-label="住宿">
+  <h2 class="sec">住宿資訊</h2>
+  <div id="hotels"></div>
+</main>
+
 <!-- 地圖 -->
 <main class="view" id="v-map" aria-label="地圖">
   <h2 class="sec">交通路線圖</h2>
+  <div class="mapfilter" id="mapfilter" role="tablist" aria-label="選擇路線"></div>
   <p class="syncnote">示意圖：點與點之間畫直線，不是實際道路。實際路線請按下方各天的 Google Maps 按鈕。</p>
   <div class="mapwrap"><svg id="routemap" viewBox="0 0 360 340" role="img" aria-label="北海道自駕路線示意圖"></svg></div>
   <div class="maplegend" id="maplegend"></div>
@@ -382,6 +396,8 @@ h2.sec{font-size:18px;font-weight:900;margin:22px 4px 10px;color:var(--fuji-deep
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5L4.9 17.5"/><path d="M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5"/></svg>天氣</button>
   <button id="t-map" data-view="map" aria-label="地圖">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>地圖</button>
+  <button id="t-hotel" data-view="hotel" aria-label="住宿">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11" r="2"/></svg>住宿</button>
 </nav>
 
 <script>
@@ -778,7 +794,7 @@ function buildChecklist(){
 function applyChecks(){ ITEMS.forEach(function(it){var cb=document.getElementById(it[0]); if(cb) cb.checked=!!checks[it[0]];}); }
 
 /* ---------- tabs ---------- */
-var VIEWS=["itinerary","guide","weather","map"];
+var VIEWS=["itinerary","guide","weather","map","hotel"];
 function showView(name){
   if(VIEWS.indexOf(name)<0) name="itinerary";
   VIEWS.forEach(function(v){
@@ -841,7 +857,7 @@ window.addEventListener("hashchange",function(){ showView(location.hash.slice(1)
   mk("polygon",{points:coast.map(function(c){return P(c[0],c[1]).join(",");}).join(" "),fill:"#fbfcfe",stroke:"#b9cde0","stroke-width":"1.5"});
   R.forEach(function(r,i){
     var pts=r.p.map(function(k){var p=P(PL[k].lat,PL[k].lon);return [p[0]+(i%3-1)*1.6,p[1]+(i%3-1)*1.6];});
-    mk("polyline",{points:pts.map(function(p){return p.join(",");}).join(" "),fill:"none",stroke:r.c,"stroke-width":"3.5","stroke-linecap":"round","stroke-linejoin":"round",opacity:"0.9","stroke-dasharray":r.train?"6 5":"none"});
+    r.el=mk("polyline",{points:pts.map(function(p){return p.join(",");}).join(" "),fill:"none",stroke:r.c,"stroke-width":"3.5","stroke-linecap":"round","stroke-linejoin":"round",opacity:"0.9","stroke-dasharray":r.train?"6 5":"none"});
   });
   var labelPos={cts:[6,12],spk:[8,-7],otr:[-6,-6,"end"],zoo:[7,4],tks:[7,-4],asa:[-6,10,"end"],bie:[7,-2],shg:[7,4],fur:[-6,12,"end"],mow:[-6,12,"end"],tei:[-7,4,"end"],nob:[-6,12,"end"],ada:[-6,10,"end"]};
   Object.keys(PL).forEach(function(k){
@@ -851,8 +867,24 @@ window.addEventListener("hashchange",function(){ showView(location.hash.slice(1)
   });
   mk("text",{x:"10",y:"330","font-size":"10",fill:"#8a8178"},"北海道（示意）");
   var lg=document.getElementById("maplegend");
+  /* whole-trip overview */
+  var all=document.createElement("div"); all.className="allroute";
+  all.innerHTML='<b>全程路線（7 晚 8 天）</b><ol>'+
+    '<li>1/25 新千歲機場 →（JR）→ 札幌，住由縁 4 晚</li>'+
+    '<li>1/26 開車：札幌 ⇄ 登別</li>'+
+    '<li>1/27 開車：札幌 → 白色戀人公園 → 小樽 → 札幌還車</li>'+
+    '<li>1/28 接送：札幌 ⇄ Teine，傍晚藻岩山</li>'+
+    '<li>1/29 JR 特急 札幌 → 旭川，取車 → 旭山動物園 → 美瑛，住 Adagio 3 晚</li>'+
+    '<li>1/30 美瑛 ⇄ 旭川・鷹栖（雪橇犬）</li>'+
+    '<li>1/31 美瑛 → 白鬚瀑布 → 富良野 → 美瑛</li>'+
+    '<li>2/1 美瑛 → 旭川還車 →（JR）→ 新千歲機場</li></ol>'+
+    '<p style="margin:0 0 8px;font-size:13px;color:#4a5462">Google Maps 全程只能看大概：它會用開車畫完整條，實際上 1/25、1/29、2/1 有搭 JR。</p>';
+  var aq=["新千歳空港","ONSEN RYOKAN 由縁 札幌","のぼりべつクマ牧場","小樽運河","サッポロテイネ オリンピアゾーン","旭川駅","旭山動物園","Adagio Retreat Tokachidake","白ひげの滝","ニングルテラス","新千歳空港"];
+  var au="https://www.google.com/maps/dir/?api=1&travelmode=driving&origin="+encodeURIComponent(aq[0])+"&destination="+encodeURIComponent(aq[aq.length-1])+"&waypoints="+encodeURIComponent(aq.slice(1,-1).join("|"));
+  var aa=document.createElement("a"); aa.className="btn btn-main"; aa.href=au; aa.target="_blank"; aa.rel="noopener"; aa.textContent="🗺️ Google Maps 全程總覽"; all.appendChild(aa);
+  lg.appendChild(all);
   R.forEach(function(r){
-    var row=document.createElement("div"); row.className="mroute";
+    var row=document.createElement("div"); row.className="mroute"; r.row=row;
     var sw=document.createElement("span"); sw.className="sw"; sw.style.background=r.train?"repeating-linear-gradient(90deg,"+r.c+" 0 6px,transparent 6px 10px)":r.c; row.appendChild(sw);
     var box=document.createElement("div");
     var b=document.createElement("b"); b.textContent=r.d+"　"+r.t; box.appendChild(b);
@@ -861,6 +893,61 @@ window.addEventListener("hashchange",function(){ showView(location.hash.slice(1)
     if(r.q.length>2) url+="&waypoints="+encodeURIComponent(r.q.slice(1,-1).join("|"));
     var a=document.createElement("a"); a.className="btn btn-main"; a.href=url; a.target="_blank"; a.rel="noopener"; a.textContent=r.train?"🚆 Google Maps 大眾運輸":"🚗 Google Maps 開車路線";
     box.appendChild(a); row.appendChild(box); lg.appendChild(row);
+  });
+  /* day filter */
+  var mf=document.getElementById("mapfilter"), days=["全程"];
+  R.forEach(function(r){ if(days.indexOf(r.d)<0) days.push(r.d); });
+  function pick(d){
+    Array.prototype.forEach.call(mf.children,function(b){ var on=b.getAttribute("data-d")===d; b.classList.toggle("on",on); b.setAttribute("aria-selected",on?"true":"false"); });
+    R.forEach(function(r){ var on=d==="全程"||r.d===d; r.el.setAttribute("opacity",on?"0.9":"0.12"); r.el.setAttribute("stroke-width",(d!=="全程"&&on)?"5":"3.5"); r.row.style.display=on?"":"none"; if(on&&d!=="全程") svg.appendChild(r.el); });
+    all.style.display=d==="全程"?"":"none";
+    try{localStorage.setItem("hk27-mapday",d);}catch(e){}
+  }
+  days.forEach(function(d){ var b=document.createElement("button"); b.type="button"; b.setAttribute("role","tab"); b.setAttribute("data-d",d); b.textContent=d; b.addEventListener("click",function(){pick(d);}); mf.appendChild(b); });
+  var sd="全程"; try{var v=localStorage.getItem("hk27-mapday"); if(v&&days.indexOf(v)>=0) sd=v;}catch(e){}
+  pick(sd);
+})();
+
+/* ---------- hotels ---------- */
+(function(){
+  var H=[
+    {img:"m1h",n:"ONSEN RYOKAN 由縁 札幌",sub:"札幌・都市溫泉旅館",rows:[
+      ["日期","1/25（一）入住 → 1/29（五）退房，4 晚"],
+      ["房間","雙人房 ×3，每間最多 2 人，房內是淋浴"],
+      ["入住","15:00–24:00 入住，11:00 退房；行李可以免費寄放"],
+      ["地址","〒060-0001 札幌市中央区北1条西7丁目6"],
+      ["電話","011-271-1126"],
+      ["交通","地下鐵大通站 1 號出口步行約 8 分；JR 札幌站步行約 13 分"],
+      ["大浴場","15:00–翌 1:00、6:00–10:00；露天風呂是登別カルルス溫泉"],
+      ["早餐","館內「夏下冬上」和食，和御膳限量，前一天要預約"],
+      ["停車","每晚 2,000 日圓，15:00 起先到先停，不能預約；停滿改停附近收費停車場（有車：1/26 晚）"]],
+     todo:"Mori Sapporo、Rakuten STAY 如果有訂要取消。1/27 晚雪衣會送到櫃台。",tel:"0112711126",q:"ONSEN RYOKAN 由縁 札幌"},
+    {img:"m3d",n:"Adagio Retreat Tokachidake 緩慢瑞萃",sub:"美瑛・薰衣草森林集團獨棟 Villa（2026 年 8 月開幕）",rows:[
+      ["日期","1/29（五）入住 → 2/1（一）退房，3 晚"],
+      ["房型","獨棟 Villa，有客廳、廚房、桑拿和篝火區"],
+      ["入住","15:00–20:00 入住，11:00 退房（我們 2/1 08:30 就要走）"],
+      ["櫃台","10:00–20:00；17:00 以後才到要先通知飯店"],
+      ["地址","〒071-0242 上川郡美瑛町字水沢清水ヶ丘"],
+      ["電話","看訂房確認信上的聯絡方式"],
+      ["交通","旭川站開車約 40 分；離美瑛市區約 5 公里，最後一段丘陵路沒有路燈，天黑前到"],
+      ["停車","免費，露天停車場"]],
+     todo:"日期要改成 1/29–1/31；入住前 72 小時聯絡飯店拿入住說明；1/29、1/31 晚餐要不要訂一起問。",tel:"",q:"Adagio Retreat Tokachidake 美瑛町字水沢清水ヶ丘"}
+  ];
+  var box=document.getElementById("hotels");
+  H.forEach(function(h){
+    var c=document.createElement("div"); c.className="hcard";
+    var im=HOTELIMG[h.img]; if(im){ var i=document.createElement("img"); i.loading="lazy"; i.src=im.src; i.alt=im.cap; i.style.objectPosition=im.pos; c.appendChild(i); }
+    var b=document.createElement("div"); b.className="hb";
+    var t=document.createElement("h3"); t.textContent=h.n; b.appendChild(t);
+    var su=document.createElement("p"); su.className="hsub"; su.textContent=h.sub; b.appendChild(su);
+    var dl=document.createElement("dl");
+    h.rows.forEach(function(r){ var dt=document.createElement("dt"); dt.textContent=r[0]; var dd=document.createElement("dd"); dd.textContent=r[1]; dl.appendChild(dt); dl.appendChild(dd); });
+    b.appendChild(dl);
+    var td=document.createElement("div"); td.className="todo"; td.textContent="⚠️ 要處理："+h.todo; b.appendChild(td);
+    var ln=document.createElement("div"); ln.className="links";
+    var m=document.createElement("a"); m.className="btn btn-main"; m.href=MAP+encodeURIComponent(h.q); m.target="_blank"; m.rel="noopener"; m.textContent="📍 Google Maps"; ln.appendChild(m);
+    if(h.tel){ var p=document.createElement("a"); p.className="btn"; p.href="tel:+81"+h.tel.slice(1); p.textContent="📞 打電話"; ln.appendChild(p); }
+    b.appendChild(ln); c.appendChild(b); box.appendChild(c);
   });
 })();
 
